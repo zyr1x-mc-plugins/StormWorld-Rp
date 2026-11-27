@@ -1,0 +1,31 @@
+{
+  "providers": [
+    {
+      "ascent": 7,
+      "chars": [
+        "ꐀ"
+      ],
+      "file": "wheel:font/sidebar_end.png",
+      "height": 32,
+      "type": "bitmap"
+    },
+    {
+      "ascent": 7,
+      "chars": [
+        "ꐁ"
+      ],
+      "file": "wheel:font/sidebar_start.png",
+      "height": 32,
+      "type": "bitmap"
+    },
+    {
+      "ascent": 7,
+      "chars": [
+        "ꐃ"
+      ],
+      "file": "wheel:font/balance_really.png",
+      "height": 32,
+      "type": "bitmap"
+    }
+  ]
+}
