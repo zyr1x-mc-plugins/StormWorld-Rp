@@ -1,0 +1,1 @@
+{"sources":[{"prefix":"entity/","source":"entity","type":"directory"},{"pattern":{"namespace":"minecraft","path":"entity/fishing_hook"},"type":"filter"}]}
